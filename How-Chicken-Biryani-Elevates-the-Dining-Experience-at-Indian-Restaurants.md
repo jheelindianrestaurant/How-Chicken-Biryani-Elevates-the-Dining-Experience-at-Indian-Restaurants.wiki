@@ -1,5 +1,7 @@
 Chicken biryani has earned a special place in Indian cuisine due to its rich aroma, colorful presentation, and layers of flavor. When searching for [popular indian restaurants near me](https://goo.gl/maps/h7qr6Kkn9EFMwayY7), diners often look for spots that prepare biryani with tender chicken, perfectly steamed rice, and a careful balance of spices. This dish is more than a meal; it offers an experience that highlights culinary skill and cultural tradition, often evoking a sense of nostalgia or celebration for those familiar with its history.
 
+![Untitled design (8)](https://github.com/user-attachments/assets/197c88b7-566c-404c-adb0-8a42fa6be35d)
+
 ## A Symphony of Flavors
 
 The magic of chicken biryani comes from its combination of textures and tastes. Soft, marinated chicken blends with fluffy rice, while an assortment of spices adds depth and warmth. Each serving tells a story, with the slow cooking process allowing the ingredients to mingle and intensify naturally, producing a complex yet harmonious flavor profile. Subtle hints of saffron and ghee further enrich the aroma, creating an inviting experience even before the first bite.
